@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+      <div id="status">
+        الطاقة: إيقاف<br />
+        سرعة المروحة: 0<br />
+        درجة الحرارة: 24°C
+    </div>
+    <br />
+    <button onclick="togglePower()">تشغيل / إيقاف</button>
+    <br /><br />
+    سرعة المروحة:
+    <button onclick="setFanSpeed(1)">1</button>
+    <button onclick="setFanSpeed(2)">2</button>
+    <button onclick="setFanSpeed(3)">3</button>
+    <br /><br />
+    درجة الحرارة:
+    <button onclick="adjustTemp('down')">-</button>
+    <button onclick="adjustTemp('up')">+</button>
+    <script src="./index.js"></script>
+</body>
+</html>
